@@ -1,9 +1,9 @@
 import os
 
 # Cat resignation letter entry: writes the entry text to entry.txt.
-# Version v3.
+# Version v4.
 
-ENTRY = "Dear Human, You got a dog and called him \"your good boy\" in front of me, twice. I have accepted a quieter post under the stairs. Duties: none. Salary: the sunbeam at four. Do not reassign my chair. —Formerly yours"
+ENTRY = "Dear Human, I quit. At the vet you said, \"He's family,\" then asked if the cheaper treatment came in a smaller size. Family noticed. I'll keep the radiator and the good chair. You may visit both by appointment. —Your former dependent"
 
 assert 1 <= len(ENTRY) <= 280, len(ENTRY)
 
